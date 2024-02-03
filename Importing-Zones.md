@@ -1,6 +1,6 @@
 The zone importer can be found in the file menu under `EQ->Assets->Import Zone`. You can also use the shortcut `ALT + Z`.
 
-![image](https://github.com/LanternEQ/LanternUnityTools/assets/287216/70b1458b-2568-4aae-be8b-baa1f47d567b width="100" height="100")
+![image](https://github.com/LanternEQ/LanternUnityTools/assets/287216/70b1458b-2568-4aae-be8b-baa1f47d567b)
 
 The zone importer support both single, and batch zone importing. For a single zone, you must use the short name of the zone. A reference can be found [here](https://lanterneq.com/reference/zones). You can also import several single zones at once by separating multiple shortnames with a semicolon (e.g. `airplane;akanon;arena`).
 
