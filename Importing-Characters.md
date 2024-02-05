@@ -1,4 +1,4 @@
-The character importer can be found in the file menu under `EQ->Assets->Import Characters`. You can also use the shortcut ALT + C.
+The character importer can be found in the file menu under `EQ->Assets->Import Characters`. You can also use the shortcut `ALT + C`.
 
 <img src="https://github.com/LanternEQ/LanternUnityTools/assets/287216/ed2d8616-cf62-4a7b-93ce-e934f932aa9e" width="400">
 
