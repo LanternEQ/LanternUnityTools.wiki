@@ -4,9 +4,9 @@ The asset copier can be found in the file menu under `EQ->Assets->Copy Assets`.
 
 This process copies and prepares extracted client content and creates several asset bundles:
 
-`CharacterSelect_Classic` - Copies and prepares the character select UI assets.
-`ClientData` - Copies required binary client data.
-`Music_Midi` - Copies XMI files.
-`Sound` - Copies all sound files.
-`Sprites` - Copies item and spell effect sprites (and assembles sprite sheets).
-`Startup` - Copies splash screens.
+* `CharacterSelect_Classic` - Copies and prepares the character select UI assets.
+* `ClientData` - Copies required binary client data.
+* `Music_Midi` - Copies XMI files.
+* `Sound` - Copies all sound files.
+* `Sprites` - Copies item and spell effect sprites (and assembles sprite sheets).
+* `Startup` - Copies splash screens.
