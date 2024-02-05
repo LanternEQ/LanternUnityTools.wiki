@@ -15,3 +15,5 @@ If you want to have access to all of the assets, run the extractor with the `all
 Once the raw assets are imported, you can run the LUT importers to convert them into Unity prefabs. Each importer can be found via the file menu under `EQ->Assets`. For a more in depth breakdown, please refer to the sections that detail each import process.
 
 <img src="https://github.com/LanternEQ/LanternUnityTools/assets/287216/e1ea75de-f86b-4a70-912b-5b3d8e99e371" width="250">
+
+Import order is not important and you can validate that you have created all of the bundles for the LanternEQ client from `EQ->Assets->Validate Bundles`.
