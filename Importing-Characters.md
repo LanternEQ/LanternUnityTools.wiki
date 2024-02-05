@@ -6,4 +6,4 @@ By default, all characters will be imported from the `EQAssets/characters` folde
 
 When the process is complete, you can find the imported characters in Assets/Content/AssetBundleContent/Characters/. At the root level, you will find all assembled character prefabs. You will find the components that make up the characters in the subfolders.
 
-![image](https://github.com/LanternEQ/LanternUnityTools/assets/287216/19f2b183-7fe0-4682-894d-e1c4140c243b)
+<img src="https://github.com/LanternEQ/LanternUnityTools/assets/287216/19f2b183-7fe0-4682-894d-e1c4140c243b" width="600">
